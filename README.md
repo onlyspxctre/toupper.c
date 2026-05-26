@@ -1,13 +1,13 @@
-# toupper.c
+# TOUPPER.C
 
-my girlfriend likes typing in all caps so I made this shit which pipes stdin into a caps lock and then pipes the output to the clipboard
+MY GIRLFRIEND LIKES TYPING IN ALL CAPS SO I MADE THIS SHIT WHICH PIPES STDIN INTO A CAPS LOCK AND THEN PIPES THE OUTPUT TO THE CLIPBOARD
 
-## Requirements
+## REQUIREMENTS
 
-- Linux (if you dont use linux fuck you)
-- Wayland (if you dont use Wayland good for you honestly)
-- wl-clipboard (if you use Wayland and you dont use this what are you doing)
+- LINUX (IF YOU DONT USE LINUX FUCK YOU)
+- WAYLAND (IF YOU DONT USE WAYLAND GOOD FOR YOU HONESTLY)
+- WL-CLIPBOARD (IF YOU USE WAYLAND AND YOU DONT USE THIS WHAT ARE YOU DOING)
 
 ## LICENSE
 
-This shit is licensed under [The Unlicense](LICENSE).
+THIS SHIT IS LICENSED UNDER [THE UNLICENSE](LICENSE).
